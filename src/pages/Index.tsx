@@ -76,8 +76,8 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden selection:bg-black/10">
       <SEO
-        title="Wawa | Estudio de Automatización, IA y Gestión Operativa"
-        description="Recupera tiempo, claridad y enfoque con automatizaciones e inteligencia artificial. Wawa es un estudio de diseño operativo para autónomos y pymes."
+        title="BA | Barbara Alcantara"
+        description="Te ajudo a gerir o seu dinheiro de maneira inteligente."
         canonical="https://somoswawa.com/"
       />
 
@@ -104,10 +104,10 @@ const Index = () => {
           {/* Main Hero Content */}
           <div className="w-full flex flex-col justify-start space-y-6 md:space-y-8 animate-fade-up">
             <h1 className="text-sm md:text-base tracking-[0.25em] opacity-80 font-sans font-medium uppercase text-white mb-2">
-              Estudio de Automatizaciones, IA & Gestión Operativa
+              Consultoria financeira
             </h1>
             <h2 className="text-[52px] sm:text-[60px] md:text-[70px] lg:text-[76px] xl:text-[84px] font-display font-medium tracking-tight leading-[0.85] text-white uppercase max-w-3xl -ml-1">
-              Escala tu<br className="hidden md:block" /> negocio sin<br className="hidden md:block" /> aumentar la<br className="hidden md:block" /> complejidad
+              Estratégias financeiras<br className="hidden md:block" /> inteligentes para<br className="hidden md:block" /> quem quer crescer<br className="hidden md:block" /> com segurança
             </h2>
           </div>
 
@@ -117,10 +117,10 @@ const Index = () => {
             <div className="md:col-span-4 flex flex-col justify-end space-y-4 animate-fade-up animation-delay-200 lg:pl-10">
               <div className="w-6 md:w-8 h-[1px] bg-white mb-1" />
               <p className="text-[11px] md:text-xs uppercase tracking-[0.2em] font-sans font-medium text-white">
-                Somos Wawa
+                Bárbara Alcantara
               </p>
               <p className="text-sm md:text-[15px] leading-relaxed font-sans font-light text-white">
-                En Wawa diseñamos e implementamos sistemas de automatización e IA que absorben el crecimiento de tu negocio: ventas, operaciones y soporte, para que puedas escalar sin depender de tareas manuales ni añadir fricción operativa.
+                Consultoria especializada em investimentos, crédito estruturado e planejamento patrimonial.
               </p>
             </div>
           </div>
@@ -133,12 +133,12 @@ const Index = () => {
           <div className="max-w-5xl mx-auto space-y-12">
             <div className="w-full text-left">
               <h2 className="text-3xl md:text-5xl font-display font-medium tracking-tight text-foreground mb-12 text-balance">
-                Escalar sin sistema multiplica complejidad
+                Crescer sem estratégia aumenta riscos financeiros
               </h2>
               <div className="space-y-6 md:space-y-8 text-foreground/80 max-w-5xl flex flex-col items-start px-4 md:px-0">
-                <p className="text-base leading-relaxed font-sans font-light tracking-wide text-left w-full">El crecimiento no solo implica vender más. Implica que cada nuevo cliente, proceso o herramienta encaje dentro de una estructura diseñada para soportarlo.</p>
-                <p className="text-base leading-relaxed font-sans font-light tracking-wide text-left pt-2 w-full">Cuando el volumen aumenta sin arquitectura, la operación se vuelve más pesada, más manual y menos predecible.</p>
-                <p className="text-base leading-relaxed font-sans font-light tracking-wide text-left pb-4 w-full">El objetivo no es evitar el caos. Es diseñar un sistema que permita crecer sin generarlo.</p>
+                <p className="text-base leading-relaxed font-sans font-light tracking-wide text-left w-full"> Falta de planejamento.</p>
+                <p className="text-base leading-relaxed font-sans font-light tracking-wide text-left pt-2 w-full">Exposição tributária.</p>
+                <p className="text-base leading-relaxed font-sans font-light tracking-wide text-left pb-4 w-full">Patrimônio desorganizado</p>
               </div>
             </div>
 
@@ -146,11 +146,11 @@ const Index = () => {
               <ul className="space-y-8 text-base leading-relaxed font-sans font-light text-foreground/80 list-none p-0">
                 <li className="flex items-start gap-4">
                   <span className="text-base font-bold mt-1.5 opacity-40 uppercase tracking-widest">01</span>
-                  <span className="leading-relaxed"><strong className="font-semibold text-foreground text-base">Gestión de leads estructurada:</strong> <span className="text-sm md:text-base font-light text-foreground/80">Cada oportunidad sigue un flujo definido, sin pérdidas ni cuellos de botella manuales.</span></span>
+                  <span className="leading-relaxed"><strong className="font-semibold text-foreground text-base">Gestão de investimentos:</strong> <span className="text-sm md:text-base font-light text-foreground/80">Cada oportunidad sigue un flujo definido, sin pérdidas ni cuellos de botella manuales.</span></span>
                 </li>
                 <li className="flex items-start gap-4">
                   <span className="text-base font-bold mt-1.5 opacity-40 uppercase tracking-widest">02</span>
-                  <span className="leading-relaxed"><strong className="font-semibold text-foreground text-base">Procesos preparados para escalar:</strong> <span className="text-sm md:text-base font-light text-foreground/80">Las tareas operativas no crecen al mismo ritmo que las ventas.</span></span>
+                  <span className="leading-relaxed"><strong className="font-semibold text-foreground text-base">Processos preparados para escalar:</strong> <span className="text-sm md:text-base font-light text-foreground/80">Las tareas operativas no crecen al mismo ritmo que las ventas.</span></span>
                 </li>
               </ul>
               <ul className="space-y-8 text-base leading-relaxed font-sans font-light text-foreground/80 list-none p-0">
@@ -254,38 +254,34 @@ const Index = () => {
               <Accordion type="single" collapsible className="w-full flex flex-col space-y-8 md:space-y-10">
                 {[
                   {
-                    id: "automatizacion",
-                    title: "AUTOMATIZACIÓN DE PROCESOS",
-                    desc: "Automatizamos las tareas repetitivas de tu negocio para que ahorres tiempo, dinero y recursos. Creamos flujos eficientes adaptados a tus necesidades para que puedas dedicarte a escalar y hacer crecer tu proyecto.",
+                    id: "investimentos",
+                   title: "INVESTIMENTOS",
+                   desc: "Estratégias personalizadas para crescimento patrimonial com segurança e visão de longo prazo."
                   },
                   {
-                    id: "ia",
-                    title: "IA Y CHATBOTS",
-                    desc: "Desplegamos agentes de inteligencia artificial y automatismos que se integran en tu web y canales de comunicación. Un sistema que filtra, cualifica y atiende 24/7, permitiéndote escalar tu capacidad de soporte y ventas sin fricción.",
+                    id: "credito",
+                    title: "SOLUÇÕES DE CRÉDITO",
+                    desc: "Acesso a crédito estruturado de forma inteligente, alinhado aos seus objetivos financeiros."
                   },
                   {
-                    id: "diseno",
-                    title: "DISEÑO WEB Y DESARROLLO VIBE CODING",
-                    desc: (
-                      <>
-                        Diseñamos experiencias digitales con estrategia que transmiten quién eres, qué haces y por qué eres la opción correcta.
-                        <br /><br />
-                        El diseño lo hacemos 100% personalizado: escuchamos, entendemos tu proyecto y creamos algo único que refleja quién eres.
-                        <br /><br />
-                        El desarrollo lo aceleramos con vibe coding que construye el código mientras nosotros nos enfocamos en lo importante: la estrategia, el diseño y que tu web cumpla tu objetivo.
-                      </>
-                    ),
+                    id: "planejamento",
+                    title: "PLANEJAMENTO PATRIMONIAL",
+                    desc: "Organização e proteção do seu patrimônio com foco em segurança e continuidade."
                   },
                   {
-                    id: "apoyo",
-                    title: "GESTIÓN OPERATIVA",
-                    desc: (
-                      <>
-                        Nos encargamos de la gestión operativa de tu negocio: desde los procesos del día a día hasta lanzamientos, eventos o picos de trabajo.
-                        <br /><br />
-                        Entendemos tu negocio a fondo y actuamos como parte de tu equipo.
-                      </>
-                    ),
+                    id: "holding",
+                    title: "HOLDING E ESTRUTURAÇÃO",
+                    desc: "Criação de estruturas eficientes para proteção, sucessão e otimização fiscal."
+                  },
+                  {
+                    id: "seguros",
+                    title: "SEGUROS E PROTEÇÃO",
+                    desc: "Cobertura estratégica para garantir estabilidade e proteção do seu patrimônio."
+                  },
+                  {
+                    id: "empresarial",
+                    title: "FINANÇAS EMPRESARIAIS",
+                    desc: "Gestão financeira e planejamento para empresas crescerem com solidez."
                   }
                 ].map((service) => (
                   <AccordionItem key={service.id} value={service.id} className="border-none">
